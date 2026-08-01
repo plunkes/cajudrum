@@ -1,0 +1,91 @@
+{
+  "packs": [
+    {
+      "id": "default",
+      "name": "Bateria",
+      "instruments": [
+        {
+          "id": "surdo1",
+          "name": "Surdo 1 (low)",
+          "defaultTimbre": "open",
+          "timbres": [
+            { "id": "open", "name": "Open", "file": "sounds/default/surdo1/open.wav" },
+            { "id": "muffled", "name": "Muffled", "file": "sounds/default/surdo1/muffled.wav" }
+          ]
+        },
+        {
+          "id": "surdo2",
+          "name": "Surdo 2 (mid)",
+          "defaultTimbre": "open",
+          "timbres": [
+            { "id": "open", "name": "Open", "file": "sounds/default/surdo2/open.wav" },
+            { "id": "muffled", "name": "Muffled", "file": "sounds/default/surdo2/muffled.wav" }
+          ]
+        },
+        {
+          "id": "surdo3",
+          "name": "Surdo 3 (high)",
+          "defaultTimbre": "open",
+          "timbres": [
+            { "id": "open", "name": "Open", "file": "sounds/default/surdo3/open.wav" },
+            { "id": "muffled", "name": "Muffled", "file": "sounds/default/surdo3/muffled.wav" }
+          ]
+        },
+        {
+          "id": "caixa",
+          "name": "Caixa",
+          "defaultTimbre": "hit",
+          "timbres": [
+            { "id": "hit", "name": "Hit", "file": "sounds/default/caixa/hit.wav" },
+            { "id": "ghost", "name": "Ghost", "file": "sounds/default/caixa/ghost.wav" },
+            { "id": "rim", "name": "Rim", "file": "sounds/default/caixa/rim.wav" }
+          ]
+        },
+        {
+          "id": "repinique",
+          "name": "Repinique",
+          "defaultTimbre": "head",
+          "timbres": [
+            { "id": "head", "name": "Head", "file": "sounds/default/repinique/head.wav" },
+            { "id": "rim", "name": "Rim", "file": "sounds/default/repinique/rim.wav" },
+            { "id": "hand", "name": "Hand", "file": "sounds/default/repinique/hand.wav" }
+          ]
+        },
+        {
+          "id": "tamborim",
+          "name": "Tamborim",
+          "defaultTimbre": "hit",
+          "timbres": [
+            { "id": "hit", "name": "Hit", "file": "sounds/default/tamborim/hit.wav" }
+          ]
+        },
+        {
+          "id": "agogo",
+          "name": "Agogô",
+          "defaultTimbre": "high",
+          "timbres": [
+            { "id": "high", "name": "High bell", "file": "sounds/default/agogo/high.wav" },
+            { "id": "low", "name": "Low bell", "file": "sounds/default/agogo/low.wav" }
+          ]
+        },
+        {
+          "id": "chocalho",
+          "name": "Chocalho / Ganzá",
+          "defaultTimbre": "shake",
+          "timbres": [
+            { "id": "shake", "name": "Shake", "file": "sounds/default/chocalho/shake.wav" }
+          ]
+        },
+        {
+          "id": "cuica",
+          "name": "Cuíca",
+          "defaultTimbre": "high",
+          "timbres": [
+            { "id": "high", "name": "High", "file": "sounds/default/cuica/high.wav" },
+            { "id": "low", "name": "Low", "file": "sounds/default/cuica/low.wav" }
+          ]
+        }
+      ]
+    }
+  ]
+}

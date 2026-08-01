@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+.DS_Store
+.vite
+*.tsbuildinfo
+
+logs
+*.log
+npm-debug.log*
